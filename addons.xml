@@ -329,6 +329,38 @@ v7.11.6: Merge and Update online sidecar saves no longer stop a video's segments
 </addon>
 <addon id="script.metadata.updatarr"
        name="Metadata Updatarr"
+       version="0.5.0"
+       provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="main.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.manage">
+      <item library="context.py">
+        <label>32050</label>
+        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
+    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
+    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
+    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.metadata.updatarr"
+       name="Metadata Updatarr"
        version="0.4.0"
        provider-name="Skippy-McSkipface">
   <requires>
@@ -628,38 +660,6 @@ v7.11.6: Merge and Update online sidecar saves no longer stop a video's segments
 			<fanart>resources/fanart.jpg</fanart>
 		</assets>
 	</extension>
-</addon>
-<addon id="script.versions.updatarr"
-       name="Video Versions Updatarr"
-       version="0.2.0"
-       provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="xbmc.python" version="3.0.0"/>
-  </requires>
-  <extension point="xbmc.python.script" library="main.py">
-    <provides>executable</provides>
-  </extension>
-  <extension point="xbmc.service" library="service.py"/>
-  <extension point="kodi.context.item">
-    <menu id="kodi.core.manage">
-      <item library="context.py">
-        <label>32050</label>
-        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,episode)</visible>
-      </item>
-    </menu>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-    <platform>all</platform>
-    <license>MIT</license>
-    <source>https://github.com/jonnypuma/script.versions.updatarr</source>
-    <website>https://github.com/jonnypuma/script.versions.updatarr</website>
-    <summary lang="en_GB">Automatically update and assign Kodi Video Versions from NFO files and filenames directly in the database.</summary>
-    <description lang="en_GB">Kodi v21+ Video Versions does not yet import version names from NFO files or filenames during library scans. Video Versions Updatarr fills this gap by reading &lt;videoassettitle&gt;, &lt;edition&gt; NFO tags, or filename edition patterns, automatically adding custom version types and updating the videoversion database table. Supports both SQLite and MariaDB/MySQL with automatic configuration detection and a minimum 3-backup retention with easy restore.</description>
-    <assets>
-      <icon>icon.png</icon>
-      <fanart>fanart.jpg</fanart>
-    </assets>
-  </extension>
 </addon>
 <addon id="script.ratings.updatarr" name="Ratings Updatarr" version="1.3.2" provider-name="Skippy-McSkipface">
   <requires>
