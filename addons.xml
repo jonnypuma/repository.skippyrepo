@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <addons>
-<addon id="skin.aeon.fuse" version="0.57.9" name="Aeon Fuse" provider-name="Skippy-McSkipface">
+<addon id="skin.aeon.fuse" version="0.58.0" name="Aeon Fuse" provider-name="Skippy-McSkipface">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.skinvariables" version="2.1.21"/>
-		<import addon="script.aeon.helper" version="0.3.142"/>
+		<import addon="script.aeon.helper" version="0.3.144"/>
 		<!-- 0.57.5 Skin settings > Sounds: the five sound sets (Kodi takes interface sounds only from sounds add-ons) -->
 		<import addon="resource.uisounds.aeonfuse.glass" version="1.0.0"/>
 		<import addon="resource.uisounds.aeonfuse.felt" version="1.0.0"/>
@@ -37,7 +37,9 @@
 		<license>GPL-2.0-or-later</license>
 		<source>https://github.com/jonnypuma</source>
 		<website>https://jonnypuma.github.io/</website>
-		<news>v0.57.6
+		<news>v0.58.0
+- Films List view: the last films of a big list show their resolution, HDR, audio and aspect chips at once when you go Up from the first film.
+v0.57.6
 - Cast on the information page: OK opens a person page (facts, biography, your titles on a career time line, other work as a poster wall).
 v0.57.5
 - Interface sounds: five sets (Glass, Felt, Droplet, Marimba, Tick) or Kodi's own, in the new Skin settings category Sounds. Glass is the default.
@@ -528,7 +530,7 @@ v7.11.6: Merge and Update online sidecar saves no longer stop a video's segments
     </assets>
   </extension>
 </addon>
-<addon id="script.aeon.helper" name="Aeon Fuse Helper" version="0.3.143" provider-name="Aeon Fuse">
+<addon id="script.aeon.helper" name="Aeon Fuse Helper" version="0.3.144" provider-name="Aeon Fuse">
 	<requires>
 		<import addon="xbmc.python" version="3.0.1"/>
 		<!-- optional: the Planner and online lists read TMDb Helper; artwork colours come from KarmaMole's helper -->
