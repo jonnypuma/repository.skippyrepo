@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <addons>
-<addon id="skin.aeon.fuse" version="0.58.2" name="Aeon Fuse" provider-name="Skippy-McSkipface">
+<addon id="skin.aeon.fuse" version="0.58.3" name="Aeon Fuse" provider-name="Skippy-McSkipface">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.skinvariables" version="2.1.21"/>
@@ -37,7 +37,9 @@
 		<license>GPL-2.0-or-later</license>
 		<source>https://github.com/jonnypuma</source>
 		<website>https://jonnypuma.github.io/</website>
-		<news>v0.58.2
+		<news>v0.58.3
+- Loading placeholders: a slow, even light sweep instead of a flicker; no longer drawn over a Home row's pictures after a submenu switch; "Artwork unavailable" only once Kodi has loaded the item.
+v0.58.2
 - Loading placeholders: Home rows and library views show soft shimmering cards while pictures load; "Artwork unavailable" when a card has no fanart.
 - Artwork views: the focused tile lifts with a soft gold glow; new option to dim the other tiles (Skin settings, library views).
 - Library pages build in: panels slide in from their side, tiles and the info card rise.
@@ -49,10 +51,6 @@ v0.58.1
 - Versions manager: Down from the version cards reaches the buttons again, and Left / Right move along them (Add version, Choose art ...).
 v0.58.0
 - Films List view: the last films of a big list show their resolution, HDR, audio and aspect chips at once when you go Up from the first film.
-v0.57.6
-- Cast on the information page: OK opens a person page (facts, biography, your titles on a career time line, other work as a poster wall).
-v0.57.5
-- Interface sounds: five sets (Glass, Felt, Droplet, Marimba, Tick) or Kodi's own, in the new Skin settings category Sounds. Glass is the default.
 		</news>
 		<assets>
 			<icon>resources/icon.png</icon>
