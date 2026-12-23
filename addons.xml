@@ -66,6 +66,38 @@
 </addon>
 <addon id="script.metadata.updatarr"
        name="Metadata Updatarr"
+       version="0.5.3"
+       provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="main.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.manage">
+      <item library="context.py">
+        <label>32050</label>
+        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
+    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
+    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
+    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.metadata.updatarr"
+       name="Metadata Updatarr"
        version="0.5.0"
        provider-name="Skippy-McSkipface">
   <requires>
@@ -127,6 +159,84 @@
 - First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
     <assets>
       <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.ratings.updatarr" name="Ratings Updatarr" version="1.3.3" provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+    <import addon="plugin.video.themoviedb.helper" version="5.3.0" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.main">
+      <item library="context_item.py">
+        <label>32105</label>
+        <visible>!String.IsEmpty(ListItem.DBID) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)]</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="login"/>
+  <extension point="xbmc.addon.metadata">
+    <reuselanguageinvoker>false</reuselanguageinvoker>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <source>local</source>
+    <summary lang="en_GB">Refresh library ratings by media type</summary>
+    <description lang="en_GB">Refresh scraped ratings for movies, TV shows, episodes, or all of those types. IMDb scores come from IMDb's non-commercial dataset files. TMDb is the main online source, and a score already cached by TMDbHelper is reused. OMDb adds Rotten Tomatoes critic and Metacritic scores. MDbList can supply IMDb, TMDb, Trakt, Rotten Tomatoes critic and audience, Metacritic, Letterboxd, and MyAnimeList scores in one call. Trakt adds a public Trakt score. Requests stay inside the limits published by those services. Personal star ratings are left alone. This product uses the TMDb API but is not endorsed or certified by TMDb.</description>
+    <news>v1.3.3
+- Suppress toast notifications and background progress overlays during video playback
+v1.3.2
+- Add Database settings tab to choose Kodi JSON-RPC, auto-detected advancedsettings.xml/SQLite, or manual MariaDB/MySQL server, port, credentials, and database name
+- Add Test database connection button and show active database target in Status &amp; test keys
+v1.3.1
+- Batch TMDb episode fetches by season, add HTTP keep-alive connection pooling and transient network retries, and shrink IMDb SQLite index by skipping unrated episodes
+- Add Status &amp; test keys panel, Dry-run preview mode with per-item change log, minimum vote-increase threshold, and optional .nfo writeback
+- Add Recently added to the main menu and episodes=true RunScript shortcut for TV shows
+v1.3.0
+- Add MDbList provider, Rotten Tomatoes Audience, Letterboxd, and MyAnimeList ratings
+- Context menu options for TV show with all episodes and season episodes
+- Option to filter by recently added days, update after video library scans, and pause during playback
+- Real progress percentages and faster SQLite indexing for IMDb datasets
+- Resolve parent show IMDb IDs for episodes, prioritize quota-limited items, and record failure details in Recent runs
+- Fix TMDbHelper cache filtering, scheduled cancellation handling, and root addon artwork paths
+v1.2.9
+- Installs on Kodi Omega 21.2
+v1.2.8
+- Use TMDbHelper's cached TMDb score when no TMDb key is set
+v1.2.7
+- Show the summary after a finished update
+v1.2.6
+- OMDb requests use the documented apikey and IMDb id lookup
+v1.2.5
+- OMDb requires an API key; the free key allows 1,000 requests a day
+v1.2.4
+- Option to write only ratings the item does not already have
+v1.2.3
+- Download IMDb data now, from the settings, as well as on the automatic schedule
+v1.2.2
+- Choose a local folder for the IMDb downloads and the SQLite index
+v1.2.1
+- Local IMDb database is a provider switch, with the other providers
+- Media type switches apply to All video and the schedule
+v1.2.0
+- Reuse a TMDb score and IDs already cached by TMDbHelper
+- Keep TMDb, Trakt, and OMDb requests inside the limits those services publish
+v1.1.0
+- IMDb scores from the IMDb dataset files, refreshed about every 30 days
+- Run daily at chosen times, or on an hourly interval
+- Background runs, a summary, and a log of the last 10 runs
+- Skip a write unless the rating moved by more than the chosen amount
+v1.0.0
+- Update movies, TV shows, episodes, or all three
+- Context menu for the selected item, its media type, or the whole video library
+- Optional scheduled run
+    </news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.png</fanart>
     </assets>
   </extension>
 </addon>
@@ -710,7 +820,7 @@ v0.58.0
 </addon>
 <addon id="service.skippy"
        name="Skippy - Video Segment Skipper"
-       version="8.37.0"
+       version="8.42.0"
        provider-name="Skippy-McSkipface">
        
     <requires>
@@ -754,7 +864,12 @@ v0.58.0
         <platform>all</platform>
         <license>MIT</license>
         <source>https://github.com/jonnypuma/service.skippy</source>
-        <news>v8.37.0: New option Save embedded chapters to sidecars: a video's own chapters that name known types are written beside it when it has no chapter file, EDL or online segments.
+        <news>v8.42.0: Seven new designs. Skip dialog and Up Next: Island, Film leader, Ticket, Frame. Up Next only: Title card, Departure board, Page corner. The Island offers Undo for six seconds after a skip.
+v8.41.0: Keep clear of subtitles for the skip dialogs too (Skip Studio, Layout): while subtitles are on, a dialog at the bottom of the screen stands higher.
+v8.40.0: After a show's last episode Up Next says you have finished it, lets you rate the show and offers another show you are in the middle of. New setting and preview in Next episode. Up Next shows the episode's length.
+v8.39.0: The segment editor offers to move a start or end you set to a nearby cut (black or quiet), with pictures. On CoreELEC and LibreELEC it needs the add-on FFmpeg Tools.
+v8.38.0: Title rules: always skip, ask or never skip a segment type for one show or film. New online source for anime: AniSkip (off by default). Chapter names keep their capitals in saved chapter files. A title rule now beats the general setting.
+v8.37.0: New option Save embedded chapters to sidecars: a video's own chapters that name known types are written beside it when it has no chapter file, EDL or online segments.
 v8.36.8: The segment editor opens in about a second during playback (the service loads it when a video starts) and shows Loading until it is filled.
 v8.36.7: Skip Studio: options a design does not use are dimmed with the reason; Poster card has Circle and Fill; new Skip button says row; the preview shows countdown and smooth; classic card presets and rows removed; saving over a preset offers its name.
 v8.36.6: Up Next's Stop after this button is now called Stop after next.
