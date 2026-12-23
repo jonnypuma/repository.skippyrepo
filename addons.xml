@@ -336,7 +336,7 @@ v1.0.0
     </assets>
   </extension>
 </addon>
-<addon id="script.aeon.helper" name="Aeon Fuse Helper" version="0.3.148" provider-name="Aeon Fuse">
+<addon id="script.aeon.helper" name="Aeon Fuse Helper" version="0.3.149" provider-name="Aeon Fuse">
 	<requires>
 		<import addon="xbmc.python" version="3.0.1"/>
 		<!-- optional: the Planner and online lists read TMDb Helper; artwork colours come from KarmaMole's helper -->
@@ -642,11 +642,11 @@ v1.0.0
         <reuselanguageinvoker>false</reuselanguageinvoker>
     </extension>
 </addon>
-<addon id="skin.aeon.fuse" version="0.58.12" name="Aeon Fuse" provider-name="Skippy-McSkipface">
+<addon id="skin.aeon.fuse" version="0.59.0" name="Aeon Fuse" provider-name="Skippy-McSkipface">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.skinvariables" version="2.1.21"/>
-		<import addon="script.aeon.helper" version="0.3.148"/>
+		<import addon="script.aeon.helper" version="0.3.149"/>
 		<!-- 0.57.5 Skin settings > Sounds: the five sound sets (Kodi takes interface sounds only from sounds add-ons) -->
 		<import addon="resource.uisounds.aeonfuse.glass" version="1.0.0"/>
 		<import addon="resource.uisounds.aeonfuse.felt" version="1.0.0"/>
@@ -679,20 +679,29 @@ v1.0.0
 		<license>GPL-2.0-or-later</license>
 		<source>https://github.com/jonnypuma</source>
 		<website>https://jonnypuma.github.io/</website>
-		<news>v0.58.3
-- Loading placeholders: a slow, even light sweep instead of a flicker; no longer drawn over a Home row's pictures after a submenu switch; "Artwork unavailable" only once Kodi has loaded the item.
-v0.58.2
-- Loading placeholders: Home rows and library views show soft shimmering cards while pictures load; "Artwork unavailable" when a card has no fanart.
-- Artwork views: the focused tile lifts with a soft gold glow; new option to dim the other tiles (Skin settings, library views).
-- Library pages build in: panels slide in from their side, tiles and the info card rise.
-- Buttons give a short press response on OK; the Home Power buttons grow on focus.
-- Showcase shows three whole posters on each side; TV show and season pages no longer show the file table.
-v0.58.1
-- Fused Glass style: the focus is now frosted glass with the white edge on every button and list, much easier to see.
-- Version picker on the poster: each version shows its resolution and source (4K · WEB-DL, 1080p · BluRay Remux), with up / down chevrons.
-- Versions manager: Down from the version cards reaches the buttons again, and Left / Right move along them (Add version, Choose art ...).
-v0.58.0
-- Films List view: the last films of a big list show their resolution, HDR, audio and aspect chips at once when you go Up from the first film.
+		<news>v0.59.0
+- Faster start: Home's rows load as soon as Home opens, and a system window waiting behind the start-up screen no longer keeps it there for 90 seconds.
+- Rating card: after a film or a season's last episode, give it your own 1 to 10 stars (Skin settings, Player).
+- Fusion: the screens that still had the old focus bar now have the frosted one, the Up next card included.
+- Readable text on every focus bar, no cut-off lines in the library, and one clock in Aeon Glass.
+v0.58.12
+- One focus colour rule in every look, gold in Fused Glass, and focus frames are no longer cut off at the edge of a list.
+- Fused Glass style: the Power menu is a full-screen page.
+v0.58.11
+- Player information screen: OK on a cast photo opens the person page; episodes show watched ticks and resume bars.
+- Fused Glass: new layout for the player's Audio and Subtitle settings.
+v0.58.10
+- The aspect ratio chip shows a film's real ratio when Curator has measured it.
+v0.58.9
+- The skin's images come packed, so Kodi loads them faster.
+v0.58.8
+- Home spotlight: film version chip (Director's Cut ...), year and genres.
+v0.58.7
+- Fused Glass style: Left and Right work again in button rows that were stuck on their first button.
+v0.58.5
+- Home: the categories under Movies, TV shows and Music show at once.
+v0.58.4
+- Fused Glass style: new Search, TV guide search, chapters, Planner and channel list.
 		</news>
 		<assets>
 			<icon>resources/icon.png</icon>
