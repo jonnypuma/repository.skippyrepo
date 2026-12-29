@@ -682,7 +682,7 @@ v1.0.0
         <reuselanguageinvoker>false</reuselanguageinvoker>
     </extension>
 </addon>
-<addon id="skin.aeon.fuse" version="0.59.1" name="Aeon Fuse" provider-name="Skippy-McSkipface">
+<addon id="skin.aeon.fuse" version="0.59.2" name="Aeon Fuse" provider-name="Skippy-McSkipface">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.skinvariables" version="2.1.21"/>
@@ -719,7 +719,9 @@ v1.0.0
 		<license>GPL-2.0-or-later</license>
 		<source>https://github.com/jonnypuma</source>
 		<website>https://jonnypuma.github.io/</website>
-		<news>v0.59.1
+		<news>v0.59.2
+- Fusion: the skin's skip button is square without the player bar too, in the same place as on the bar.
+v0.59.1
 - Reviews on the information page: readable names, no more codes such as ** in the text, and they show for titles with an &amp; too.
 - Aeon's channel manager shows its title and whole channel names; the channel group manager has its title too.
 - Your own rating as a star on posters, lists of your highest rated for Home, and a star button for the song playing.
@@ -731,9 +733,6 @@ v0.59.0
 - Rating card: after a film or a season's last episode, give it your own 1 to 10 stars (Skin settings, Player).
 - Fusion: the screens that still had the old focus bar now have the frosted one, the Up next card included.
 - Readable text on every focus bar, no cut-off lines in the library, and one clock in Aeon Glass.
-v0.58.12
-- One focus colour rule in every look, gold in Fused Glass, and focus frames are no longer cut off at the edge of a list.
-- Fused Glass style: the Power menu is a full-screen page.
 		</news>
 		<assets>
 			<icon>resources/icon.png</icon>
