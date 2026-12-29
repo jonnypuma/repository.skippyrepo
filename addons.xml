@@ -1,6 +1,382 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <addons>
-<addon id="script.aeon.helper" name="Aeon Fuse Helper" version="0.3.150" provider-name="Aeon Fuse">
+<addon id="script.metadata.updatarr"
+       name="Metadata Updatarr"
+       version="0.5.1"
+       provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="main.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.manage">
+      <item library="context.py">
+        <label>32050</label>
+        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
+    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
+    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
+    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.metadata.updatarr"
+       name="Metadata Updatarr"
+       version="0.5.2"
+       provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="main.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.manage">
+      <item library="context.py">
+        <label>32050</label>
+        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
+    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
+    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
+    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.metadata.updatarr"
+       name="Metadata Updatarr"
+       version="0.5.4"
+       provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="main.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.manage">
+      <item library="context.py">
+        <label>32050</label>
+        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
+    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
+    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
+    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
+    <news>v0.5.4
+- Suppress notifications during video playback and cancel background scans promptly on Kodi shutdown
+v0.5.3
+- Removed quality-based version naming fallback when no edition is present in NFO or filenames
+v0.5.2
+- Added local-first artwork lookup to Missing Metadata, single-item Repair Broken Artwork in context menu, Run All artwork repair, opt-in background artwork repair, and keyart/fanart1-9 online fallback
+v0.5.1
+- Added local-first artwork repair, skipped Kodi skin icons, and added Movie Set unreachable-share guard</news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.metadata.updatarr"
+       name="Metadata Updatarr"
+       version="0.5.3"
+       provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="main.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.manage">
+      <item library="context.py">
+        <label>32050</label>
+        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
+    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
+    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
+    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.metadata.updatarr"
+       name="Metadata Updatarr"
+       version="0.5.0"
+       provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="main.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.manage">
+      <item library="context.py">
+        <label>32050</label>
+        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
+    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
+    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
+    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="resource.uisounds.aeonfuse.marimba" version="1.0.0" name="Aeon Fuse sounds: Marimba" provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="kodi.resource" version="1.0.0"/>
+  </requires>
+  <extension point="kodi.resource.uisounds"/>
+  <extension point="kodi.addon.metadata">
+    <summary lang="en_GB">Aeon Fuse interface sounds: Marimba</summary>
+    <description lang="en_GB">Tuned wooden notes in A major; the notification plays a short chord. One of five sound sets made for the Aeon Fuse skin (Skin settings &gt; Sounds); works with any skin from Settings &gt; Interface &gt; Sounds.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <news>v1.0.0
+- First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+<addon id="resource.uisounds.aeonfuse.glass" version="1.0.0" name="Aeon Fuse sounds: Glass" provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="kodi.resource" version="1.0.0"/>
+  </requires>
+  <extension point="kodi.resource.uisounds"/>
+  <extension point="kodi.addon.metadata">
+    <summary lang="en_GB">Aeon Fuse interface sounds: Glass</summary>
+    <description lang="en_GB">Clear, high and short: a light tap on a glass pane. OK rings like a small bell. One of five sound sets made for the Aeon Fuse skin (Skin settings &gt; Sounds); works with any skin from Settings &gt; Interface &gt; Sounds.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <news>v1.0.0
+- First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.ratings.updatarr" name="Ratings Updatarr" version="1.3.3" provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+    <import addon="plugin.video.themoviedb.helper" version="5.3.0" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.main">
+      <item library="context_item.py">
+        <label>32105</label>
+        <visible>!String.IsEmpty(ListItem.DBID) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)]</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="login"/>
+  <extension point="xbmc.addon.metadata">
+    <reuselanguageinvoker>false</reuselanguageinvoker>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <source>local</source>
+    <summary lang="en_GB">Refresh library ratings by media type</summary>
+    <description lang="en_GB">Refresh scraped ratings for movies, TV shows, episodes, or all of those types. IMDb scores come from IMDb's non-commercial dataset files. TMDb is the main online source, and a score already cached by TMDbHelper is reused. OMDb adds Rotten Tomatoes critic and Metacritic scores. MDbList can supply IMDb, TMDb, Trakt, Rotten Tomatoes critic and audience, Metacritic, Letterboxd, and MyAnimeList scores in one call. Trakt adds a public Trakt score. Requests stay inside the limits published by those services. Personal star ratings are left alone. This product uses the TMDb API but is not endorsed or certified by TMDb.</description>
+    <news>v1.3.3
+- Suppress toast notifications and background progress overlays during video playback
+v1.3.2
+- Add Database settings tab to choose Kodi JSON-RPC, auto-detected advancedsettings.xml/SQLite, or manual MariaDB/MySQL server, port, credentials, and database name
+- Add Test database connection button and show active database target in Status &amp; test keys
+v1.3.1
+- Batch TMDb episode fetches by season, add HTTP keep-alive connection pooling and transient network retries, and shrink IMDb SQLite index by skipping unrated episodes
+- Add Status &amp; test keys panel, Dry-run preview mode with per-item change log, minimum vote-increase threshold, and optional .nfo writeback
+- Add Recently added to the main menu and episodes=true RunScript shortcut for TV shows
+v1.3.0
+- Add MDbList provider, Rotten Tomatoes Audience, Letterboxd, and MyAnimeList ratings
+- Context menu options for TV show with all episodes and season episodes
+- Option to filter by recently added days, update after video library scans, and pause during playback
+- Real progress percentages and faster SQLite indexing for IMDb datasets
+- Resolve parent show IMDb IDs for episodes, prioritize quota-limited items, and record failure details in Recent runs
+- Fix TMDbHelper cache filtering, scheduled cancellation handling, and root addon artwork paths
+v1.2.9
+- Installs on Kodi Omega 21.2
+v1.2.8
+- Use TMDbHelper's cached TMDb score when no TMDb key is set
+v1.2.7
+- Show the summary after a finished update
+v1.2.6
+- OMDb requests use the documented apikey and IMDb id lookup
+v1.2.5
+- OMDb requires an API key; the free key allows 1,000 requests a day
+v1.2.4
+- Option to write only ratings the item does not already have
+v1.2.3
+- Download IMDb data now, from the settings, as well as on the automatic schedule
+v1.2.2
+- Choose a local folder for the IMDb downloads and the SQLite index
+v1.2.1
+- Local IMDb database is a provider switch, with the other providers
+- Media type switches apply to All video and the schedule
+v1.2.0
+- Reuse a TMDb score and IDs already cached by TMDbHelper
+- Keep TMDb, Trakt, and OMDb requests inside the limits those services publish
+v1.1.0
+- IMDb scores from the IMDb dataset files, refreshed about every 30 days
+- Run daily at chosen times, or on an hourly interval
+- Background runs, a summary, and a log of the last 10 runs
+- Skip a write unless the rating moved by more than the chosen amount
+v1.0.0
+- Update movies, TV shows, episodes, or all three
+- Context menu for the selected item, its media type, or the whole video library
+- Optional scheduled run
+    </news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.png</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.ratings.updatarr" name="Ratings Updatarr" version="1.3.2" provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+    <import addon="plugin.video.themoviedb.helper" version="5.3.0" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.main">
+      <item library="context_item.py">
+        <label>32105</label>
+        <visible>!String.IsEmpty(ListItem.DBID) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)]</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="login"/>
+  <extension point="xbmc.addon.metadata">
+    <reuselanguageinvoker>false</reuselanguageinvoker>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <source>local</source>
+    <summary lang="en_GB">Refresh library ratings by media type</summary>
+    <description lang="en_GB">Refresh scraped ratings for movies, TV shows, episodes, or all of those types. IMDb scores come from IMDb's non-commercial dataset files. TMDb is the main online source, and a score already cached by TMDbHelper is reused. OMDb adds Rotten Tomatoes critic and Metacritic scores. MDbList can supply IMDb, TMDb, Trakt, Rotten Tomatoes critic and audience, Metacritic, Letterboxd, and MyAnimeList scores in one call. Trakt adds a public Trakt score. Requests stay inside the limits published by those services. Personal star ratings are left alone. This product uses the TMDb API but is not endorsed or certified by TMDb.</description>
+    <news>v1.3.2
+- Add Database settings tab to choose Kodi JSON-RPC, auto-detected advancedsettings.xml/SQLite, or manual MariaDB/MySQL server, port, credentials, and database name
+- Add Test database connection button and show active database target in Status &amp; test keys
+v1.3.1
+- Batch TMDb episode fetches by season, add HTTP keep-alive connection pooling and transient network retries, and shrink IMDb SQLite index by skipping unrated episodes
+- Add Status &amp; test keys panel, Dry-run preview mode with per-item change log, minimum vote-increase threshold, and optional .nfo writeback
+- Add Recently added to the main menu and episodes=true RunScript shortcut for TV shows
+v1.3.0
+- Add MDbList provider, Rotten Tomatoes Audience, Letterboxd, and MyAnimeList ratings
+- Context menu options for TV show with all episodes and season episodes
+- Option to filter by recently added days, update after video library scans, and pause during playback
+- Real progress percentages and faster SQLite indexing for IMDb datasets
+- Resolve parent show IMDb IDs for episodes, prioritize quota-limited items, and record failure details in Recent runs
+- Fix TMDbHelper cache filtering, scheduled cancellation handling, and root addon artwork paths
+v1.2.9
+- Installs on Kodi Omega 21.2
+v1.2.8
+- Use TMDbHelper's cached TMDb score when no TMDb key is set
+v1.2.7
+- Show the summary after a finished update
+v1.2.6
+- OMDb requests use the documented apikey and IMDb id lookup
+v1.2.5
+- OMDb requires an API key; the free key allows 1,000 requests a day
+v1.2.4
+- Option to write only ratings the item does not already have
+v1.2.3
+- Download IMDb data now, from the settings, as well as on the automatic schedule
+v1.2.2
+- Choose a local folder for the IMDb downloads and the SQLite index
+v1.2.1
+- Local IMDb database is a provider switch, with the other providers
+- Media type switches apply to All video and the schedule
+v1.2.0
+- Reuse a TMDb score and IDs already cached by TMDbHelper
+- Keep TMDb, Trakt, and OMDb requests inside the limits those services publish
+v1.1.0
+- IMDb scores from the IMDb dataset files, refreshed about every 30 days
+- Run daily at chosen times, or on an hourly interval
+- Background runs, a summary, and a log of the last 10 runs
+- Skip a write unless the rating moved by more than the chosen amount
+v1.0.0
+- Update movies, TV shows, episodes, or all three
+- Context menu for the selected item, its media type, or the whole video library
+- Optional scheduled run
+    </news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.png</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="visualization.aeonwave.windows-x64" version="1.5.2" name="Aeon Fuse Waveform Visualizer (Windows x64)" provider-name="Aeon Fuse">
+  <requires>
+    <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4"/>
+    <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1"/>
+    <import addon="kodi.binary.global.filesystem" minversion="1.1.11" version="1.1.11"/>
+    <import addon="kodi.binary.instance.visualization" minversion="5.0.0" version="5.0.0"/>
+  </requires>
+  <extension point="xbmc.player.musicviz" library_windx="visualization.aeonwave.dll"/>
+  <extension point="xbmc.addon.metadata">
+    <platform>windx</platform>
+    <license>GPL-2.0-or-later</license>
+    <source>https://github.com/xbmc/visualization.waveform</source>
+    <summary lang="en_GB">One thin waveform line, made for the Aeon Fuse Now playing card (Windows x64)</summary>
+    <description lang="en_GB">Build for Windows x64 (DirectX 11): Kodi for Windows. Aeon Fuse Waveform Visualizer is the Waveform visualisation of Kodi (by MrC and Team Kodi, visualization.waveform 22.1.1) changed for the Aeon Fuse skin: it draws one channel (left or right), both mixed, both overlaid, or both as two lines (as Waveform does), as a line through the middle of its box, of the same thin width on flat and steep strokes. Each point is the average of the audio it covers, smoothed with its neighbours and the frame before, and drawn as a smooth curve, so the line stays calm. How much is set by Smoothness, 0 (the raw samples, as Waveform) to 10 (calmest). Settings: channels, smoothness, points per line, height, smooth curve, line thickness, colours. Install the build for your device: the same add-on is published for Linux ARM64, Linux ARM 32-bit, Linux x86-64 and Windows x64.</description>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.aeon.helper" name="Aeon Fuse Helper" version="0.3.151" provider-name="Aeon Fuse">
 	<requires>
 		<import addon="xbmc.python" version="3.0.1"/>
 		<!-- optional: the Planner and online lists read TMDb Helper; artwork colours come from KarmaMole's helper -->
@@ -170,52 +546,6 @@
     </assets>
   </extension>
 </addon>
-<addon id="repository.skippyrepo"
-       name="Skippy Repo"
-       version="1.0.4"
-       provider-name="Skippy-McSkipface">
-
-    <extension point="xbmc.addon.repository">
-        <dir>
-            <version>21.2.0</version>
-            <info>https://raw.githubusercontent.com/jonnypuma/repository.skippyrepo/main/addons.xml</info>
-            <checksum>https://raw.githubusercontent.com/jonnypuma/repository.skippyrepo/main/addons.xml.md5</checksum>
-            <datadir zip="true">https://raw.githubusercontent.com/jonnypuma/repository.skippyrepo/main/zips/</datadir>
-        </dir>
-    </extension>
-
-    <extension point="xbmc.addon.metadata">
-        <summary lang="en">Github repository for Skippy - Video Segment Skipper for Kodi and companion Segment Editor</summary>
-        <description lang="en">Installs Skippy, Segment Editor and other Kodi addons</description>
-        <platform>all</platform>
-        <assets>
-            <icon>icon.png</icon>
-            <fanart>fanart.png</fanart>
-            <screenshot>screenshot01.png</screenshot>
-            <screenshot>screenshot02.png</screenshot>
-            <screenshot>screenshot03.png</screenshot>
-        </assets>
-    </extension>
-</addon>
-
-
-
-<addon id="screensaver.aeon.fuse" name="Aeon Fuse Screensaver" version="1.3.0" provider-name="Aeon Fuse">
-	<requires>
-		<import addon="xbmc.python" version="3.0.1"/>
-	</requires>
-	<extension point="xbmc.ui.screensaver" library="screensaver.py"/>
-	<extension point="xbmc.addon.metadata">
-		<summary lang="en_GB">Random movies, TV shows and albums from your library, in the Aeon Fuse look.</summary>
-		<description lang="en_GB">The Aeon Fuse skin's screensaver as a regular Kodi screensaver: choose it and its wait time under Settings > Interface > Screensaver. It cycles through random movies, TV shows and albums (each can be switched off in its settings). Under another skin it shows a black screen.</description>
-		<platform>all</platform>
-		<license>GPL-2.0-or-later</license>
-		<assets>
-			<icon>resources/icon.png</icon>
-			<fanart>resources/fanart.jpg</fanart>
-		</assets>
-	</extension>
-</addon>
 <addon id="visualization.aeonwave.linux-armv7" version="1.5.2" name="Aeon Fuse Waveform Visualizer (Linux ARM 32-bit)" provider-name="Aeon Fuse">
   <requires>
     <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4"/>
@@ -233,6 +563,91 @@
     <assets>
       <icon>resources/icon.png</icon>
       <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="screensaver.aeon.fuse" name="Aeon Fuse Screensaver" version="1.3.0" provider-name="Aeon Fuse">
+	<requires>
+		<import addon="xbmc.python" version="3.0.1"/>
+	</requires>
+	<extension point="xbmc.ui.screensaver" library="screensaver.py"/>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">Random movies, TV shows and albums from your library, in the Aeon Fuse look.</summary>
+		<description lang="en_GB">The Aeon Fuse skin's screensaver as a regular Kodi screensaver: choose it and its wait time under Settings > Interface > Screensaver. It cycles through random movies, TV shows and albums (each can be switched off in its settings). Under another skin it shows a black screen.</description>
+		<platform>all</platform>
+		<license>GPL-2.0-or-later</license>
+		<assets>
+			<icon>resources/icon.png</icon>
+			<fanart>resources/fanart.jpg</fanart>
+		</assets>
+	</extension>
+</addon>
+<addon id="service.library.updatarr"
+       name="Library Updatarr"
+       version="2.3.0"
+       provider-name="Skippy-McSkipface">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.service" library="service.py" start="login"/>
+    <extension point="xbmc.python.script" library="launcher.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="kodi.context.item">
+        <menu id="kodi.core.main">
+            <item library="context.py">
+                <label>32000</label>
+                <visible>System.HasAddon(service.library.updatarr) + System.AddonIsEnabled(service.library.updatarr) + !String.IsEmpty(ListItem.DBID) + !String.IsEmpty(ListItem.DBType) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)]</visible>
+            </item>
+            <item library="context_remove.py">
+                <label>32070</label>
+                <visible>System.HasAddon(service.library.updatarr) + System.AddonIsEnabled(service.library.updatarr) + !String.IsEmpty(ListItem.DBID) + !String.IsEmpty(ListItem.DBType) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,musicvideo)]</visible>
+            </item>
+        </menu>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Populate missing metadata and artwork for existing library items.</summary>
+        <description lang="en_GB">Library Updatarr scans your existing Kodi video library for movies, TV shows, and episodes with missing posters, fanart, or metadata. It applies local artwork and NFO files first, then uses your installed online scrapers to fill remaining gaps — without wiping the database or scanning for new files.</description>
+        <platform>all</platform>
+        <license>GPL-2.0-or-later</license>
+        <news>2.3.0 — Run lock, episode/movie artwork extensions, batched artwork updates, and bug fixes. 2.2.2 — Remove from library: video types only (not music). 2.2.1 — tvshow.path warning.</news>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="resource.uisounds.aeonfuse.felt" version="1.0.0" name="Aeon Fuse sounds: Felt" provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="kodi.resource" version="1.0.0"/>
+  </requires>
+  <extension point="kodi.resource.uisounds"/>
+  <extension point="kodi.addon.metadata">
+    <summary lang="en_GB">Aeon Fuse interface sounds: Felt</summary>
+    <description lang="en_GB">Low and soft: a key pressed on felt. Warm thumps, nothing sharp. One of five sound sets made for the Aeon Fuse skin (Skin settings &gt; Sounds); works with any skin from Settings &gt; Interface &gt; Sounds.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <news>v1.0.0
+- First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+<addon id="resource.uisounds.aeonfuse.droplet" version="1.0.0" name="Aeon Fuse sounds: Droplet" provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="kodi.resource" version="1.0.0"/>
+  </requires>
+  <extension point="kodi.resource.uisounds"/>
+  <extension point="kodi.addon.metadata">
+    <summary lang="en_GB">Aeon Fuse interface sounds: Droplet</summary>
+    <description lang="en_GB">Water drops that rise in pitch; Back is a drop falling. One of five sound sets made for the Aeon Fuse skin (Skin settings &gt; Sounds); works with any skin from Settings &gt; Interface &gt; Sounds.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <news>v1.0.0
+- First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
+    <assets>
+      <icon>icon.png</icon>
     </assets>
   </extension>
 </addon>
@@ -265,6 +680,185 @@
         <description lang="en_GB">Texture Cache Utility (script.texture.cache) is a Kodi GUI wrapper for Milhouse's texturecache. Cache artwork, prune, clean orphans, and run QA from Kodi with presets, progress, cancel, scheduled maintenance, and a library context menu. Bundled engine: https://github.com/xbmc/texturecache</description>
         <news lang="en_GB">2.0.8: Fix password/API key leak in kodi.log, make cache.dropfile cross-platform, atomic lock/state writes, throttle live status writes, quote-aware command splitting, bounded results reading, multi-command summaries, and Linux clipboard support.</news>
         <reuselanguageinvoker>false</reuselanguageinvoker>
+    </extension>
+</addon>
+<addon id="skin.aeon.fuse" version="0.59.3" name="Aeon Fuse" provider-name="Skippy-McSkipface">
+	<requires>
+		<import addon="xbmc.gui" version="5.17.0"/>
+		<import addon="script.skinvariables" version="2.1.21"/>
+		<import addon="script.aeon.helper" version="0.3.151"/>
+		<!-- 0.57.5 Skin settings > Sounds: the five sound sets (Kodi takes interface sounds only from sounds add-ons) -->
+		<import addon="resource.uisounds.aeonfuse.glass" version="1.0.0"/>
+		<import addon="resource.uisounds.aeonfuse.felt" version="1.0.0"/>
+		<import addon="resource.uisounds.aeonfuse.droplet" version="1.0.0"/>
+		<import addon="resource.uisounds.aeonfuse.marimba" version="1.0.0"/>
+		<import addon="resource.uisounds.aeonfuse.tick" version="1.0.0"/>
+		<!-- Optional: borrowed artwork colour (TMDb Helper colour service) and true Next up (embuary). -->
+		<!-- optional: each adds its feature when installed (README.md, "Add-ons", says what and where to get it) -->
+		<import addon="plugin.video.themoviedb.helper" version="4.0.0" optional="true"/>
+		<import addon="script.embuary.helper" version="2.0.0" optional="true"/>
+		<import addon="script.artistslideshow" optional="true"/>
+		<import addon="script.cu.lrclyrics" optional="true"/>
+		<import addon="script.karmamole.helper" optional="true"/>
+		<import addon="service.skippy" optional="true"/>
+		<import addon="service.trickplay" optional="true"/>
+		<import addon="resource.images.studios.white" optional="true"/>
+		<import addon="resource.images.recordlabels.white" optional="true"/>
+		<import addon="resource.images.languageflags.colour" optional="true"/>
+		<import addon="resource.images.languageflags.rounded" optional="true"/>
+		<import addon="resource.fonts.copacetic" optional="true"/>
+		<import addon="resource.font.robotocjksc" optional="true"/>
+	</requires>
+	<extension point="xbmc.gui.skin" debugging="false" effectslowdown="1">
+		<res width="1920" height="1080" aspect="16:9" default="true" folder="1080i"/>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">Aeon Fuse - the look of Aeon 2 with ideas from Arctic Fuse, built on the Glass skin.</summary>
+		<description lang="en_GB">Aeon Fuse brings the look of Aeon 2 to Kodi with ideas from Arctic Fuse. Three themes (Aeon, Aeon Glass, Fused Glass), four menu styles, library views for films, shows and music with watched marks, media chips and time left, a Planner of new episodes, and its own screensaver and waveform visualizer. Built on the Glass skin; the Aeon Fuse Helper add-on does the work Kodi cannot.</description>
+		<platform>all</platform>
+		<license>GPL-2.0-or-later</license>
+		<source>https://github.com/jonnypuma</source>
+		<website>https://jonnypuma.github.io/</website>
+		<news>v0.59.3
+- Fusion: lower player controls, with the plot and cast while the film plays and the disc turning out of the poster.
+- DTS-ES, DTS Express and DTS 96/24 read as DTS.
+v0.59.2
+- Fusion: the skin's skip button is square without the player bar too, in the same place as on the bar.
+v0.59.1
+- Reviews on the information page: readable names, no more codes such as ** in the text, and they show for titles with an &amp; too.
+- Aeon's channel manager shows its title and whole channel names; the channel group manager has its title too.
+- Your own rating as a star on posters, lists of your highest rated for Home, and a star button for the song playing.
+- Fusion: new player controls along the bottom edge, and a small bar in the same look while you skip or pause.
+- Aeon and Aeon Glass: a new TV guide with days and programme details, a search page that shows results as you type, and chapter, picture and sound in the player.
+- Context menus show when there are more rows.
+v0.59.0
+- Faster start: Home's rows load as soon as Home opens, and a system window waiting behind the start-up screen no longer keeps it there for 90 seconds.
+- Rating card: after a film or a season's last episode, give it your own 1 to 10 stars (Skin settings, Player).
+- Fusion: the screens that still had the old focus bar now have the frosted one, the Up next card included.
+- Readable text on every focus bar, no cut-off lines in the library, and one clock in Aeon Glass.
+		</news>
+		<assets>
+			<icon>resources/icon.png</icon>
+			<fanart>resources/fanart.jpg</fanart>
+			<screenshot>resources/screenshot-01.jpg</screenshot>
+			<screenshot>resources/screenshot-02.jpg</screenshot>
+			<screenshot>resources/screenshot-03.jpg</screenshot>
+			<screenshot>resources/screenshot-04.jpg</screenshot>
+			<screenshot>resources/screenshot-05.jpg</screenshot>
+			<screenshot>resources/screenshot-06.jpg</screenshot>
+			<screenshot>resources/screenshot-07.jpg</screenshot>
+			<screenshot>resources/screenshot-08.jpg</screenshot>
+			<screenshot>resources/screenshot-09.jpg</screenshot>
+			<screenshot>resources/screenshot-10.jpg</screenshot>
+			<screenshot>resources/screenshot-11.jpg</screenshot>
+			<screenshot>resources/screenshot-12.jpg</screenshot>
+			<screenshot>resources/screenshot-13.jpg</screenshot>
+			<screenshot>resources/screenshot-14.jpg</screenshot>
+			<screenshot>resources/screenshot-15.jpg</screenshot>
+			<screenshot>resources/screenshot-16.jpg</screenshot>
+			<screenshot>resources/screenshot-17.jpg</screenshot>
+			<screenshot>resources/screenshot-18.jpg</screenshot>
+			<screenshot>resources/screenshot-19.jpg</screenshot>
+			<screenshot>resources/screenshot-20.jpg</screenshot>
+			<screenshot>resources/screenshot-21.jpg</screenshot>
+			<screenshot>resources/screenshot-22.jpg</screenshot>
+		</assets>
+	</extension>
+</addon>
+<addon id="resource.uisounds.aeonfuse.tick" version="1.0.0" name="Aeon Fuse sounds: Tick" provider-name="Skippy-McSkipface">
+  <requires>
+    <import addon="kodi.resource" version="1.0.0"/>
+  </requires>
+  <extension point="kodi.resource.uisounds"/>
+  <extension point="kodi.addon.metadata">
+    <summary lang="en_GB">Aeon Fuse interface sounds: Tick</summary>
+    <description lang="en_GB">Dry mechanical ticks like a click wheel; plain beeps for notifications. One of five sound sets made for the Aeon Fuse skin (Skin settings &gt; Sounds); works with any skin from Settings &gt; Interface &gt; Sounds.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <news>v1.0.0
+- First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+
+<addon id="service.trickplay"
+       name="Trickplay Preview"
+       version="9.8.1"
+       provider-name="Skippy-McSkipface">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.script" library="script_generator.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" start="login"/>
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <license>GPL-2.0-or-later</license>
+        <summary lang="en">Shows Jellyfin trickplay seek thumbnails during video scrubbing.</summary>
+        <description lang="en">Reads or generates Jellyfin trickplay sprite tiles alongside your media, crops preview frames with Pillow while you scrub, and shows them via skin window properties. Optional ffmpeg generator writes .trickplay sidecars; use Install preview tools for Pillow (preview) and ffmpeg (generation). Use Show addon status / Install skin snippet in settings (DialogSeekBar.xml for most skins; VideoFullScreen.xml for Bello). Generation/HDR requires ffmpeg, ffprobe, and optionally dovi_tool.</description>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="visualization.aeonwave.linux-x86_64" version="1.5.2" name="Aeon Fuse Waveform Visualizer (Linux x86-64)" provider-name="Aeon Fuse">
+  <requires>
+    <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4"/>
+    <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1"/>
+    <import addon="kodi.binary.global.filesystem" minversion="1.1.11" version="1.1.11"/>
+    <import addon="kodi.binary.instance.visualization" minversion="5.0.0" version="5.0.0"/>
+  </requires>
+  <extension point="xbmc.player.musicviz" library_linux="visualization.aeonwave.so.1.5.2"/>
+  <extension point="xbmc.addon.metadata">
+    <platform>linux</platform>
+    <license>GPL-2.0-or-later</license>
+    <source>https://github.com/xbmc/visualization.waveform</source>
+    <summary lang="en_GB">One thin waveform line, made for the Aeon Fuse Now playing card (Linux x86-64)</summary>
+    <description lang="en_GB">Build for Linux x86-64 (OpenGL): desktop Linux, LibreELEC Generic. Aeon Fuse Waveform Visualizer is the Waveform visualisation of Kodi (by MrC and Team Kodi, visualization.waveform 22.1.1) changed for the Aeon Fuse skin: it draws one channel (left or right), both mixed, both overlaid, or both as two lines (as Waveform does), as a line through the middle of its box, of the same thin width on flat and steep strokes. Each point is the average of the audio it covers, smoothed with its neighbours and the frame before, and drawn as a smooth curve, so the line stays calm. How much is set by Smoothness, 0 (the raw samples, as Waveform) to 10 (calmest). Settings: channels, smoothness, points per line, height, smooth curve, line thickness, colours. Install the build for your device: the same add-on is published for Linux ARM64, Linux ARM 32-bit, Linux x86-64 and Windows x64.</description>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="service.audio.enforcer" name="Audio Enforcer" version="1.2.1" provider-name="Skippy-McSkipface">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.service" library="default.py" start="startup">
+    </extension>
+    <extension point="xbmc.python.script" library="resources/lib/showrules.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="kodi.context.item">
+        <menu id="kodi.core.main">
+            <item library="resources/lib/context.py">
+                <label>32080</label>
+                <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,season)</visible>
+            </item>
+        </menu>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Selects a preferred audio track when playback starts</summary>
+        <description lang="en">Audio Enforcer selects the first available audio track from up to five choices when a video starts. A choice can be the original language, the file's default track, Kodi's audio language, or a specific language. The original language comes from the file, and from TheMovieDB Helper when the file does not say. Commentary tracks can be skipped. Trailers, extras, and individual shows or movies can each use their own choice.</description>
+        <platform>all</platform>
+        <language>en</language>
+        <license>MIT</license>
+        <forum>https://github.com/jonnypuma/service.audio.enforcer/issues</forum>
+        <website>https://jonnypuma.github.io/#/service.audio.enforcer</website>
+        <source>https://github.com/jonnypuma/service.audio.enforcer</source>
+        <news>Version 1.2.1 suppresses on-screen toast notifications during Live TV playback while continuing to select the preferred audio track.</news>
+        <settings>
+            <setting file="resources/settings.xml" />
+        </settings>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.png</fanart>
+        </assets>
     </extension>
 </addon>
 <addon id="service.skippy"
@@ -408,123 +1002,36 @@ v7.11.6: Merge and Update online sidecar saves no longer stop a video's segments
         </assets>
     </extension>
 </addon>
-<addon id="resource.uisounds.aeonfuse.droplet" version="1.0.0" name="Aeon Fuse sounds: Droplet" provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="kodi.resource" version="1.0.0"/>
-  </requires>
-  <extension point="kodi.resource.uisounds"/>
-  <extension point="kodi.addon.metadata">
-    <summary lang="en_GB">Aeon Fuse interface sounds: Droplet</summary>
-    <description lang="en_GB">Water drops that rise in pitch; Back is a drop falling. One of five sound sets made for the Aeon Fuse skin (Skin settings &gt; Sounds); works with any skin from Settings &gt; Interface &gt; Sounds.</description>
-    <platform>all</platform>
-    <license>GPL-2.0-or-later</license>
-    <news>v1.0.0
-- First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
-    <assets>
-      <icon>icon.png</icon>
-    </assets>
-  </extension>
+<addon id="repository.skippyrepo"
+       name="Skippy Repo"
+       version="1.0.4"
+       provider-name="Skippy-McSkipface">
+
+    <extension point="xbmc.addon.repository">
+        <dir>
+            <version>21.2.0</version>
+            <info>https://raw.githubusercontent.com/jonnypuma/repository.skippyrepo/main/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/jonnypuma/repository.skippyrepo/main/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/jonnypuma/repository.skippyrepo/main/zips/</datadir>
+        </dir>
+    </extension>
+
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Github repository for Skippy - Video Segment Skipper for Kodi and companion Segment Editor</summary>
+        <description lang="en">Installs Skippy, Segment Editor and other Kodi addons</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.png</fanart>
+            <screenshot>screenshot01.png</screenshot>
+            <screenshot>screenshot02.png</screenshot>
+            <screenshot>screenshot03.png</screenshot>
+        </assets>
+    </extension>
 </addon>
-<addon id="visualization.aeonwave.windows-x64" version="1.5.2" name="Aeon Fuse Waveform Visualizer (Windows x64)" provider-name="Aeon Fuse">
-  <requires>
-    <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4"/>
-    <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1"/>
-    <import addon="kodi.binary.global.filesystem" minversion="1.1.11" version="1.1.11"/>
-    <import addon="kodi.binary.instance.visualization" minversion="5.0.0" version="5.0.0"/>
-  </requires>
-  <extension point="xbmc.player.musicviz" library_windx="visualization.aeonwave.dll"/>
-  <extension point="xbmc.addon.metadata">
-    <platform>windx</platform>
-    <license>GPL-2.0-or-later</license>
-    <source>https://github.com/xbmc/visualization.waveform</source>
-    <summary lang="en_GB">One thin waveform line, made for the Aeon Fuse Now playing card (Windows x64)</summary>
-    <description lang="en_GB">Build for Windows x64 (DirectX 11): Kodi for Windows. Aeon Fuse Waveform Visualizer is the Waveform visualisation of Kodi (by MrC and Team Kodi, visualization.waveform 22.1.1) changed for the Aeon Fuse skin: it draws one channel (left or right), both mixed, both overlaid, or both as two lines (as Waveform does), as a line through the middle of its box, of the same thin width on flat and steep strokes. Each point is the average of the audio it covers, smoothed with its neighbours and the frame before, and drawn as a smooth curve, so the line stays calm. How much is set by Smoothness, 0 (the raw samples, as Waveform) to 10 (calmest). Settings: channels, smoothness, points per line, height, smooth curve, line thickness, colours. Install the build for your device: the same add-on is published for Linux ARM64, Linux ARM 32-bit, Linux x86-64 and Windows x64.</description>
-    <assets>
-      <icon>resources/icon.png</icon>
-      <fanart>resources/fanart.jpg</fanart>
-    </assets>
-  </extension>
-</addon>
-<addon id="skin.aeon.fuse" version="0.59.2" name="Aeon Fuse" provider-name="Skippy-McSkipface">
-	<requires>
-		<import addon="xbmc.gui" version="5.17.0"/>
-		<import addon="script.skinvariables" version="2.1.21"/>
-		<import addon="script.aeon.helper" version="0.3.150"/>
-		<!-- 0.57.5 Skin settings > Sounds: the five sound sets (Kodi takes interface sounds only from sounds add-ons) -->
-		<import addon="resource.uisounds.aeonfuse.glass" version="1.0.0"/>
-		<import addon="resource.uisounds.aeonfuse.felt" version="1.0.0"/>
-		<import addon="resource.uisounds.aeonfuse.droplet" version="1.0.0"/>
-		<import addon="resource.uisounds.aeonfuse.marimba" version="1.0.0"/>
-		<import addon="resource.uisounds.aeonfuse.tick" version="1.0.0"/>
-		<!-- Optional: borrowed artwork colour (TMDb Helper colour service) and true Next up (embuary). -->
-		<!-- optional: each adds its feature when installed (README.md, "Add-ons", says what and where to get it) -->
-		<import addon="plugin.video.themoviedb.helper" version="4.0.0" optional="true"/>
-		<import addon="script.embuary.helper" version="2.0.0" optional="true"/>
-		<import addon="script.artistslideshow" optional="true"/>
-		<import addon="script.cu.lrclyrics" optional="true"/>
-		<import addon="script.karmamole.helper" optional="true"/>
-		<import addon="service.skippy" optional="true"/>
-		<import addon="service.trickplay" optional="true"/>
-		<import addon="resource.images.studios.white" optional="true"/>
-		<import addon="resource.images.recordlabels.white" optional="true"/>
-		<import addon="resource.images.languageflags.colour" optional="true"/>
-		<import addon="resource.images.languageflags.rounded" optional="true"/>
-		<import addon="resource.fonts.copacetic" optional="true"/>
-		<import addon="resource.font.robotocjksc" optional="true"/>
-	</requires>
-	<extension point="xbmc.gui.skin" debugging="false" effectslowdown="1">
-		<res width="1920" height="1080" aspect="16:9" default="true" folder="1080i"/>
-	</extension>
-	<extension point="xbmc.addon.metadata">
-		<summary lang="en_GB">Aeon Fuse - the look of Aeon 2 with ideas from Arctic Fuse, built on the Glass skin.</summary>
-		<description lang="en_GB">Aeon Fuse brings the look of Aeon 2 to Kodi with ideas from Arctic Fuse. Three themes (Aeon, Aeon Glass, Fused Glass), four menu styles, library views for films, shows and music with watched marks, media chips and time left, a Planner of new episodes, and its own screensaver and waveform visualizer. Built on the Glass skin; the Aeon Fuse Helper add-on does the work Kodi cannot.</description>
-		<platform>all</platform>
-		<license>GPL-2.0-or-later</license>
-		<source>https://github.com/jonnypuma</source>
-		<website>https://jonnypuma.github.io/</website>
-		<news>v0.59.2
-- Fusion: the skin's skip button is square without the player bar too, in the same place as on the bar.
-v0.59.1
-- Reviews on the information page: readable names, no more codes such as ** in the text, and they show for titles with an &amp; too.
-- Aeon's channel manager shows its title and whole channel names; the channel group manager has its title too.
-- Your own rating as a star on posters, lists of your highest rated for Home, and a star button for the song playing.
-- Fusion: new player controls along the bottom edge, with the subtitles, sound, picture and chapter in use on the buttons, and a small bar in the same look while you skip or pause.
-- Aeon and Aeon Glass: a new TV guide with days and programme details, a search page that shows results as you type, and chapter, picture and sound in the player.
-- Context menus show when there are more rows.
-v0.59.0
-- Faster start: Home's rows load as soon as Home opens, and a system window waiting behind the start-up screen no longer keeps it there for 90 seconds.
-- Rating card: after a film or a season's last episode, give it your own 1 to 10 stars (Skin settings, Player).
-- Fusion: the screens that still had the old focus bar now have the frosted one, the Up next card included.
-- Readable text on every focus bar, no cut-off lines in the library, and one clock in Aeon Glass.
-		</news>
-		<assets>
-			<icon>resources/icon.png</icon>
-			<fanart>resources/fanart.jpg</fanart>
-			<screenshot>resources/screenshot-01.jpg</screenshot>
-			<screenshot>resources/screenshot-02.jpg</screenshot>
-			<screenshot>resources/screenshot-03.jpg</screenshot>
-			<screenshot>resources/screenshot-04.jpg</screenshot>
-			<screenshot>resources/screenshot-05.jpg</screenshot>
-			<screenshot>resources/screenshot-06.jpg</screenshot>
-			<screenshot>resources/screenshot-07.jpg</screenshot>
-			<screenshot>resources/screenshot-08.jpg</screenshot>
-			<screenshot>resources/screenshot-09.jpg</screenshot>
-			<screenshot>resources/screenshot-10.jpg</screenshot>
-			<screenshot>resources/screenshot-11.jpg</screenshot>
-			<screenshot>resources/screenshot-12.jpg</screenshot>
-			<screenshot>resources/screenshot-13.jpg</screenshot>
-			<screenshot>resources/screenshot-14.jpg</screenshot>
-			<screenshot>resources/screenshot-15.jpg</screenshot>
-			<screenshot>resources/screenshot-16.jpg</screenshot>
-			<screenshot>resources/screenshot-17.jpg</screenshot>
-			<screenshot>resources/screenshot-18.jpg</screenshot>
-			<screenshot>resources/screenshot-19.jpg</screenshot>
-			<screenshot>resources/screenshot-20.jpg</screenshot>
-			<screenshot>resources/screenshot-21.jpg</screenshot>
-			<screenshot>resources/screenshot-22.jpg</screenshot>
-		</assets>
-	</extension>
-</addon>
+
+
+
 <addon id="service.subtitle.enforcer" name="Subtitle Enforcer" version="2.4.3" provider-name="Skippy-McSkipface">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
@@ -554,509 +1061,5 @@ v0.59.0
             <fanart>fanart.png</fanart>
         </assets>
     </extension>
-</addon>
-<addon id="resource.uisounds.aeonfuse.glass" version="1.0.0" name="Aeon Fuse sounds: Glass" provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="kodi.resource" version="1.0.0"/>
-  </requires>
-  <extension point="kodi.resource.uisounds"/>
-  <extension point="kodi.addon.metadata">
-    <summary lang="en_GB">Aeon Fuse interface sounds: Glass</summary>
-    <description lang="en_GB">Clear, high and short: a light tap on a glass pane. OK rings like a small bell. One of five sound sets made for the Aeon Fuse skin (Skin settings &gt; Sounds); works with any skin from Settings &gt; Interface &gt; Sounds.</description>
-    <platform>all</platform>
-    <license>GPL-2.0-or-later</license>
-    <news>v1.0.0
-- First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
-    <assets>
-      <icon>icon.png</icon>
-    </assets>
-  </extension>
-</addon>
-<addon id="resource.uisounds.aeonfuse.tick" version="1.0.0" name="Aeon Fuse sounds: Tick" provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="kodi.resource" version="1.0.0"/>
-  </requires>
-  <extension point="kodi.resource.uisounds"/>
-  <extension point="kodi.addon.metadata">
-    <summary lang="en_GB">Aeon Fuse interface sounds: Tick</summary>
-    <description lang="en_GB">Dry mechanical ticks like a click wheel; plain beeps for notifications. One of five sound sets made for the Aeon Fuse skin (Skin settings &gt; Sounds); works with any skin from Settings &gt; Interface &gt; Sounds.</description>
-    <platform>all</platform>
-    <license>GPL-2.0-or-later</license>
-    <news>v1.0.0
-- First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
-    <assets>
-      <icon>icon.png</icon>
-    </assets>
-  </extension>
-</addon>
-<addon id="visualization.aeonwave.linux-x86_64" version="1.5.2" name="Aeon Fuse Waveform Visualizer (Linux x86-64)" provider-name="Aeon Fuse">
-  <requires>
-    <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4"/>
-    <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1"/>
-    <import addon="kodi.binary.global.filesystem" minversion="1.1.11" version="1.1.11"/>
-    <import addon="kodi.binary.instance.visualization" minversion="5.0.0" version="5.0.0"/>
-  </requires>
-  <extension point="xbmc.player.musicviz" library_linux="visualization.aeonwave.so.1.5.2"/>
-  <extension point="xbmc.addon.metadata">
-    <platform>linux</platform>
-    <license>GPL-2.0-or-later</license>
-    <source>https://github.com/xbmc/visualization.waveform</source>
-    <summary lang="en_GB">One thin waveform line, made for the Aeon Fuse Now playing card (Linux x86-64)</summary>
-    <description lang="en_GB">Build for Linux x86-64 (OpenGL): desktop Linux, LibreELEC Generic. Aeon Fuse Waveform Visualizer is the Waveform visualisation of Kodi (by MrC and Team Kodi, visualization.waveform 22.1.1) changed for the Aeon Fuse skin: it draws one channel (left or right), both mixed, both overlaid, or both as two lines (as Waveform does), as a line through the middle of its box, of the same thin width on flat and steep strokes. Each point is the average of the audio it covers, smoothed with its neighbours and the frame before, and drawn as a smooth curve, so the line stays calm. How much is set by Smoothness, 0 (the raw samples, as Waveform) to 10 (calmest). Settings: channels, smoothness, points per line, height, smooth curve, line thickness, colours. Install the build for your device: the same add-on is published for Linux ARM64, Linux ARM 32-bit, Linux x86-64 and Windows x64.</description>
-    <assets>
-      <icon>resources/icon.png</icon>
-      <fanart>resources/fanart.jpg</fanart>
-    </assets>
-  </extension>
-</addon>
-<addon id="script.ratings.updatarr" name="Ratings Updatarr" version="1.3.3" provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="xbmc.python" version="3.0.1"/>
-    <import addon="plugin.video.themoviedb.helper" version="5.3.0" optional="true"/>
-  </requires>
-  <extension point="xbmc.python.script" library="default.py">
-    <provides>executable</provides>
-  </extension>
-  <extension point="kodi.context.item">
-    <menu id="kodi.core.main">
-      <item library="context_item.py">
-        <label>32105</label>
-        <visible>!String.IsEmpty(ListItem.DBID) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)]</visible>
-      </item>
-    </menu>
-  </extension>
-  <extension point="xbmc.service" library="service.py" start="login"/>
-  <extension point="xbmc.addon.metadata">
-    <reuselanguageinvoker>false</reuselanguageinvoker>
-    <platform>all</platform>
-    <license>GPL-2.0-or-later</license>
-    <source>local</source>
-    <summary lang="en_GB">Refresh library ratings by media type</summary>
-    <description lang="en_GB">Refresh scraped ratings for movies, TV shows, episodes, or all of those types. IMDb scores come from IMDb's non-commercial dataset files. TMDb is the main online source, and a score already cached by TMDbHelper is reused. OMDb adds Rotten Tomatoes critic and Metacritic scores. MDbList can supply IMDb, TMDb, Trakt, Rotten Tomatoes critic and audience, Metacritic, Letterboxd, and MyAnimeList scores in one call. Trakt adds a public Trakt score. Requests stay inside the limits published by those services. Personal star ratings are left alone. This product uses the TMDb API but is not endorsed or certified by TMDb.</description>
-    <news>v1.3.3
-- Suppress toast notifications and background progress overlays during video playback
-v1.3.2
-- Add Database settings tab to choose Kodi JSON-RPC, auto-detected advancedsettings.xml/SQLite, or manual MariaDB/MySQL server, port, credentials, and database name
-- Add Test database connection button and show active database target in Status &amp; test keys
-v1.3.1
-- Batch TMDb episode fetches by season, add HTTP keep-alive connection pooling and transient network retries, and shrink IMDb SQLite index by skipping unrated episodes
-- Add Status &amp; test keys panel, Dry-run preview mode with per-item change log, minimum vote-increase threshold, and optional .nfo writeback
-- Add Recently added to the main menu and episodes=true RunScript shortcut for TV shows
-v1.3.0
-- Add MDbList provider, Rotten Tomatoes Audience, Letterboxd, and MyAnimeList ratings
-- Context menu options for TV show with all episodes and season episodes
-- Option to filter by recently added days, update after video library scans, and pause during playback
-- Real progress percentages and faster SQLite indexing for IMDb datasets
-- Resolve parent show IMDb IDs for episodes, prioritize quota-limited items, and record failure details in Recent runs
-- Fix TMDbHelper cache filtering, scheduled cancellation handling, and root addon artwork paths
-v1.2.9
-- Installs on Kodi Omega 21.2
-v1.2.8
-- Use TMDbHelper's cached TMDb score when no TMDb key is set
-v1.2.7
-- Show the summary after a finished update
-v1.2.6
-- OMDb requests use the documented apikey and IMDb id lookup
-v1.2.5
-- OMDb requires an API key; the free key allows 1,000 requests a day
-v1.2.4
-- Option to write only ratings the item does not already have
-v1.2.3
-- Download IMDb data now, from the settings, as well as on the automatic schedule
-v1.2.2
-- Choose a local folder for the IMDb downloads and the SQLite index
-v1.2.1
-- Local IMDb database is a provider switch, with the other providers
-- Media type switches apply to All video and the schedule
-v1.2.0
-- Reuse a TMDb score and IDs already cached by TMDbHelper
-- Keep TMDb, Trakt, and OMDb requests inside the limits those services publish
-v1.1.0
-- IMDb scores from the IMDb dataset files, refreshed about every 30 days
-- Run daily at chosen times, or on an hourly interval
-- Background runs, a summary, and a log of the last 10 runs
-- Skip a write unless the rating moved by more than the chosen amount
-v1.0.0
-- Update movies, TV shows, episodes, or all three
-- Context menu for the selected item, its media type, or the whole video library
-- Optional scheduled run
-    </news>
-    <assets>
-      <icon>icon.png</icon>
-      <fanart>fanart.png</fanart>
-    </assets>
-  </extension>
-</addon>
-<addon id="script.ratings.updatarr" name="Ratings Updatarr" version="1.3.2" provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="xbmc.python" version="3.0.1"/>
-    <import addon="plugin.video.themoviedb.helper" version="5.3.0" optional="true"/>
-  </requires>
-  <extension point="xbmc.python.script" library="default.py">
-    <provides>executable</provides>
-  </extension>
-  <extension point="kodi.context.item">
-    <menu id="kodi.core.main">
-      <item library="context_item.py">
-        <label>32105</label>
-        <visible>!String.IsEmpty(ListItem.DBID) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)]</visible>
-      </item>
-    </menu>
-  </extension>
-  <extension point="xbmc.service" library="service.py" start="login"/>
-  <extension point="xbmc.addon.metadata">
-    <reuselanguageinvoker>false</reuselanguageinvoker>
-    <platform>all</platform>
-    <license>GPL-2.0-or-later</license>
-    <source>local</source>
-    <summary lang="en_GB">Refresh library ratings by media type</summary>
-    <description lang="en_GB">Refresh scraped ratings for movies, TV shows, episodes, or all of those types. IMDb scores come from IMDb's non-commercial dataset files. TMDb is the main online source, and a score already cached by TMDbHelper is reused. OMDb adds Rotten Tomatoes critic and Metacritic scores. MDbList can supply IMDb, TMDb, Trakt, Rotten Tomatoes critic and audience, Metacritic, Letterboxd, and MyAnimeList scores in one call. Trakt adds a public Trakt score. Requests stay inside the limits published by those services. Personal star ratings are left alone. This product uses the TMDb API but is not endorsed or certified by TMDb.</description>
-    <news>v1.3.2
-- Add Database settings tab to choose Kodi JSON-RPC, auto-detected advancedsettings.xml/SQLite, or manual MariaDB/MySQL server, port, credentials, and database name
-- Add Test database connection button and show active database target in Status &amp; test keys
-v1.3.1
-- Batch TMDb episode fetches by season, add HTTP keep-alive connection pooling and transient network retries, and shrink IMDb SQLite index by skipping unrated episodes
-- Add Status &amp; test keys panel, Dry-run preview mode with per-item change log, minimum vote-increase threshold, and optional .nfo writeback
-- Add Recently added to the main menu and episodes=true RunScript shortcut for TV shows
-v1.3.0
-- Add MDbList provider, Rotten Tomatoes Audience, Letterboxd, and MyAnimeList ratings
-- Context menu options for TV show with all episodes and season episodes
-- Option to filter by recently added days, update after video library scans, and pause during playback
-- Real progress percentages and faster SQLite indexing for IMDb datasets
-- Resolve parent show IMDb IDs for episodes, prioritize quota-limited items, and record failure details in Recent runs
-- Fix TMDbHelper cache filtering, scheduled cancellation handling, and root addon artwork paths
-v1.2.9
-- Installs on Kodi Omega 21.2
-v1.2.8
-- Use TMDbHelper's cached TMDb score when no TMDb key is set
-v1.2.7
-- Show the summary after a finished update
-v1.2.6
-- OMDb requests use the documented apikey and IMDb id lookup
-v1.2.5
-- OMDb requires an API key; the free key allows 1,000 requests a day
-v1.2.4
-- Option to write only ratings the item does not already have
-v1.2.3
-- Download IMDb data now, from the settings, as well as on the automatic schedule
-v1.2.2
-- Choose a local folder for the IMDb downloads and the SQLite index
-v1.2.1
-- Local IMDb database is a provider switch, with the other providers
-- Media type switches apply to All video and the schedule
-v1.2.0
-- Reuse a TMDb score and IDs already cached by TMDbHelper
-- Keep TMDb, Trakt, and OMDb requests inside the limits those services publish
-v1.1.0
-- IMDb scores from the IMDb dataset files, refreshed about every 30 days
-- Run daily at chosen times, or on an hourly interval
-- Background runs, a summary, and a log of the last 10 runs
-- Skip a write unless the rating moved by more than the chosen amount
-v1.0.0
-- Update movies, TV shows, episodes, or all three
-- Context menu for the selected item, its media type, or the whole video library
-- Optional scheduled run
-    </news>
-    <assets>
-      <icon>icon.png</icon>
-      <fanart>fanart.png</fanart>
-    </assets>
-  </extension>
-</addon>
-<addon id="resource.uisounds.aeonfuse.marimba" version="1.0.0" name="Aeon Fuse sounds: Marimba" provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="kodi.resource" version="1.0.0"/>
-  </requires>
-  <extension point="kodi.resource.uisounds"/>
-  <extension point="kodi.addon.metadata">
-    <summary lang="en_GB">Aeon Fuse interface sounds: Marimba</summary>
-    <description lang="en_GB">Tuned wooden notes in A major; the notification plays a short chord. One of five sound sets made for the Aeon Fuse skin (Skin settings &gt; Sounds); works with any skin from Settings &gt; Interface &gt; Sounds.</description>
-    <platform>all</platform>
-    <license>GPL-2.0-or-later</license>
-    <news>v1.0.0
-- First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
-    <assets>
-      <icon>icon.png</icon>
-    </assets>
-  </extension>
-</addon>
-<addon id="service.audio.enforcer" name="Audio Enforcer" version="1.2.1" provider-name="Skippy-McSkipface">
-    <requires>
-        <import addon="xbmc.python" version="3.0.0"/>
-    </requires>
-    <extension point="xbmc.service" library="default.py" start="startup">
-    </extension>
-    <extension point="xbmc.python.script" library="resources/lib/showrules.py">
-        <provides>executable</provides>
-    </extension>
-    <extension point="kodi.context.item">
-        <menu id="kodi.core.main">
-            <item library="resources/lib/context.py">
-                <label>32080</label>
-                <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,season)</visible>
-            </item>
-        </menu>
-    </extension>
-    <extension point="xbmc.addon.metadata">
-        <summary lang="en">Selects a preferred audio track when playback starts</summary>
-        <description lang="en">Audio Enforcer selects the first available audio track from up to five choices when a video starts. A choice can be the original language, the file's default track, Kodi's audio language, or a specific language. The original language comes from the file, and from TheMovieDB Helper when the file does not say. Commentary tracks can be skipped. Trailers, extras, and individual shows or movies can each use their own choice.</description>
-        <platform>all</platform>
-        <language>en</language>
-        <license>MIT</license>
-        <forum>https://github.com/jonnypuma/service.audio.enforcer/issues</forum>
-        <website>https://jonnypuma.github.io/#/service.audio.enforcer</website>
-        <source>https://github.com/jonnypuma/service.audio.enforcer</source>
-        <news>Version 1.2.1 suppresses on-screen toast notifications during Live TV playback while continuing to select the preferred audio track.</news>
-        <settings>
-            <setting file="resources/settings.xml" />
-        </settings>
-        <assets>
-            <icon>icon.png</icon>
-            <fanart>fanart.png</fanart>
-        </assets>
-    </extension>
-</addon>
-<addon id="resource.uisounds.aeonfuse.felt" version="1.0.0" name="Aeon Fuse sounds: Felt" provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="kodi.resource" version="1.0.0"/>
-  </requires>
-  <extension point="kodi.resource.uisounds"/>
-  <extension point="kodi.addon.metadata">
-    <summary lang="en_GB">Aeon Fuse interface sounds: Felt</summary>
-    <description lang="en_GB">Low and soft: a key pressed on felt. Warm thumps, nothing sharp. One of five sound sets made for the Aeon Fuse skin (Skin settings &gt; Sounds); works with any skin from Settings &gt; Interface &gt; Sounds.</description>
-    <platform>all</platform>
-    <license>GPL-2.0-or-later</license>
-    <news>v1.0.0
-- First version: cursor, OK, back, notification, notification closing and screenshot sounds.</news>
-    <assets>
-      <icon>icon.png</icon>
-    </assets>
-  </extension>
-</addon>
-<addon id="service.library.updatarr"
-       name="Library Updatarr"
-       version="2.3.0"
-       provider-name="Skippy-McSkipface">
-    <requires>
-        <import addon="xbmc.python" version="3.0.0"/>
-    </requires>
-    <extension point="xbmc.service" library="service.py" start="login"/>
-    <extension point="xbmc.python.script" library="launcher.py">
-        <provides>executable</provides>
-    </extension>
-    <extension point="kodi.context.item">
-        <menu id="kodi.core.main">
-            <item library="context.py">
-                <label>32000</label>
-                <visible>System.HasAddon(service.library.updatarr) + System.AddonIsEnabled(service.library.updatarr) + !String.IsEmpty(ListItem.DBID) + !String.IsEmpty(ListItem.DBType) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode)]</visible>
-            </item>
-            <item library="context_remove.py">
-                <label>32070</label>
-                <visible>System.HasAddon(service.library.updatarr) + System.AddonIsEnabled(service.library.updatarr) + !String.IsEmpty(ListItem.DBID) + !String.IsEmpty(ListItem.DBType) + [String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,musicvideo)]</visible>
-            </item>
-        </menu>
-    </extension>
-    <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">Populate missing metadata and artwork for existing library items.</summary>
-        <description lang="en_GB">Library Updatarr scans your existing Kodi video library for movies, TV shows, and episodes with missing posters, fanart, or metadata. It applies local artwork and NFO files first, then uses your installed online scrapers to fill remaining gaps — without wiping the database or scanning for new files.</description>
-        <platform>all</platform>
-        <license>GPL-2.0-or-later</license>
-        <news>2.3.0 — Run lock, episode/movie artwork extensions, batched artwork updates, and bug fixes. 2.2.2 — Remove from library: video types only (not music). 2.2.1 — tvshow.path warning.</news>
-        <assets>
-            <icon>icon.png</icon>
-            <fanart>fanart.jpg</fanart>
-        </assets>
-    </extension>
-</addon>
-
-<addon id="service.trickplay"
-       name="Trickplay Preview"
-       version="9.8.1"
-       provider-name="Skippy-McSkipface">
-    <requires>
-        <import addon="xbmc.python" version="3.0.0"/>
-    </requires>
-    <extension point="xbmc.python.script" library="script_generator.py">
-        <provides>executable</provides>
-    </extension>
-    <extension point="xbmc.service" library="service.py" start="login"/>
-    <extension point="xbmc.addon.metadata">
-        <platform>all</platform>
-        <license>GPL-2.0-or-later</license>
-        <summary lang="en">Shows Jellyfin trickplay seek thumbnails during video scrubbing.</summary>
-        <description lang="en">Reads or generates Jellyfin trickplay sprite tiles alongside your media, crops preview frames with Pillow while you scrub, and shows them via skin window properties. Optional ffmpeg generator writes .trickplay sidecars; use Install preview tools for Pillow (preview) and ffmpeg (generation). Use Show addon status / Install skin snippet in settings (DialogSeekBar.xml for most skins; VideoFullScreen.xml for Bello). Generation/HDR requires ffmpeg, ffprobe, and optionally dovi_tool.</description>
-        <assets>
-            <icon>icon.png</icon>
-            <fanart>fanart.jpg</fanart>
-        </assets>
-    </extension>
-</addon>
-<addon id="script.metadata.updatarr"
-       name="Metadata Updatarr"
-       version="0.5.0"
-       provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="xbmc.python" version="3.0.0"/>
-  </requires>
-  <extension point="xbmc.python.script" library="main.py">
-    <provides>executable</provides>
-  </extension>
-  <extension point="xbmc.service" library="service.py"/>
-  <extension point="kodi.context.item">
-    <menu id="kodi.core.manage">
-      <item library="context.py">
-        <label>32050</label>
-        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
-      </item>
-    </menu>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-    <platform>all</platform>
-    <license>MIT</license>
-    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
-    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
-    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
-    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
-    <assets>
-      <icon>icon.png</icon>
-      <fanart>fanart.jpg</fanart>
-    </assets>
-  </extension>
-</addon>
-<addon id="script.metadata.updatarr"
-       name="Metadata Updatarr"
-       version="0.5.3"
-       provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="xbmc.python" version="3.0.0"/>
-  </requires>
-  <extension point="xbmc.python.script" library="main.py">
-    <provides>executable</provides>
-  </extension>
-  <extension point="xbmc.service" library="service.py"/>
-  <extension point="kodi.context.item">
-    <menu id="kodi.core.manage">
-      <item library="context.py">
-        <label>32050</label>
-        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
-      </item>
-    </menu>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-    <platform>all</platform>
-    <license>MIT</license>
-    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
-    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
-    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
-    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
-    <assets>
-      <icon>icon.png</icon>
-      <fanart>fanart.jpg</fanart>
-    </assets>
-  </extension>
-</addon>
-<addon id="script.metadata.updatarr"
-       name="Metadata Updatarr"
-       version="0.5.2"
-       provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="xbmc.python" version="3.0.0"/>
-  </requires>
-  <extension point="xbmc.python.script" library="main.py">
-    <provides>executable</provides>
-  </extension>
-  <extension point="xbmc.service" library="service.py"/>
-  <extension point="kodi.context.item">
-    <menu id="kodi.core.manage">
-      <item library="context.py">
-        <label>32050</label>
-        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
-      </item>
-    </menu>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-    <platform>all</platform>
-    <license>MIT</license>
-    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
-    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
-    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
-    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
-    <assets>
-      <icon>icon.png</icon>
-      <fanart>fanart.jpg</fanart>
-    </assets>
-  </extension>
-</addon>
-<addon id="script.metadata.updatarr"
-       name="Metadata Updatarr"
-       version="0.5.1"
-       provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="xbmc.python" version="3.0.0"/>
-  </requires>
-  <extension point="xbmc.python.script" library="main.py">
-    <provides>executable</provides>
-  </extension>
-  <extension point="xbmc.service" library="service.py"/>
-  <extension point="kodi.context.item">
-    <menu id="kodi.core.manage">
-      <item library="context.py">
-        <label>32050</label>
-        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
-      </item>
-    </menu>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-    <platform>all</platform>
-    <license>MIT</license>
-    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
-    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
-    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
-    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
-    <assets>
-      <icon>icon.png</icon>
-      <fanart>fanart.jpg</fanart>
-    </assets>
-  </extension>
-</addon>
-<addon id="script.metadata.updatarr"
-       name="Metadata Updatarr"
-       version="0.5.4"
-       provider-name="Skippy-McSkipface">
-  <requires>
-    <import addon="xbmc.python" version="3.0.0"/>
-  </requires>
-  <extension point="xbmc.python.script" library="main.py">
-    <provides>executable</provides>
-  </extension>
-  <extension point="xbmc.service" library="service.py"/>
-  <extension point="kodi.context.item">
-    <menu id="kodi.core.manage">
-      <item library="context.py">
-        <label>32050</label>
-        <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,set)</visible>
-      </item>
-    </menu>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-    <platform>all</platform>
-    <license>MIT</license>
-    <source>https://github.com/jonnypuma/script.metadata.updatarr</source>
-    <website>https://github.com/jonnypuma/script.metadata.updatarr</website>
-    <summary lang="en_GB">Unified Kodi metadata, artwork, localized age ratings &amp; Video Versions updater.</summary>
-    <description lang="en_GB">Metadata Updatarr combines Video Versions management (NFO/filename edition detection, quality badges, duplicate movie &amp; TV episode grouping, orphaned version cleanup, bulk auto-selected default versions, custom mapping editor, label normalization) with comprehensive library enrichment (season/movie/set/TV/episode plots, TV status, release dates, original titles, episode guest cast, optional TMDB keyword tags, automatic IMDb/TVDB ID backfill, extended Fanart.tv artwork, smart retry backoff, country-specific age ratings, primary + fallback languages, directors/writers/cast/trailers/countries, missing &amp; broken 404/local artwork repair with Textures.db invalidation, sidecar .nfo write-back export, centralized locks/audit &amp; scan cache manager, path exclusions, and per-item field locking &amp; revert). Supports SQLite and single/multi-schema MariaDB/MySQL with fast differential &amp; full 3+ backup retention.</description>
-    <news>v0.5.4
-- Suppress notifications during video playback and cancel background scans promptly on Kodi shutdown
-v0.5.3
-- Removed quality-based version naming fallback when no edition is present in NFO or filenames
-v0.5.2
-- Added local-first artwork lookup to Missing Metadata, single-item Repair Broken Artwork in context menu, Run All artwork repair, opt-in background artwork repair, and keyart/fanart1-9 online fallback
-v0.5.1
-- Added local-first artwork repair, skipped Kodi skin icons, and added Movie Set unreachable-share guard</news>
-    <assets>
-      <icon>icon.png</icon>
-      <fanart>fanart.jpg</fanart>
-    </assets>
-  </extension>
 </addon>
 </addons>
