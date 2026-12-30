@@ -682,7 +682,7 @@ v1.0.0
         <reuselanguageinvoker>false</reuselanguageinvoker>
     </extension>
 </addon>
-<addon id="skin.aeon.fuse" version="0.59.3" name="Aeon Fuse" provider-name="Skippy-McSkipface">
+<addon id="skin.aeon.fuse" version="0.59.4" name="Aeon Fuse" provider-name="Skippy-McSkipface">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.skinvariables" version="2.1.21"/>
@@ -719,11 +719,14 @@ v1.0.0
 		<license>GPL-2.0-or-later</license>
 		<source>https://github.com/jonnypuma</source>
 		<website>https://jonnypuma.github.io/</website>
-		<news>v0.59.3
+		<news>v0.59.4
+- Fusion and Aeon Glass: in settings rows with arrows, the arrow in focus is filled with gold.
+- Aeon Glass: no white bar on text fields any more.
+v0.59.3
 - Fusion: lower player controls, with the plot and cast while the film plays and the disc turning out of the poster.
 - DTS-ES, DTS Express and DTS 96/24 read as DTS.
 v0.59.2
-- Fusion: the skin's skip button is square without the player bar too, in the same place as on the bar.
+- Fusion: the skin's skip button is square without the player bar too.
 v0.59.1
 - Reviews on the information page: readable names, no more codes such as ** in the text, and they show for titles with an &amp; too.
 - Aeon's channel manager shows its title and whole channel names; the channel group manager has its title too.
@@ -735,7 +738,6 @@ v0.59.0
 - Faster start: Home's rows load as soon as Home opens, and a system window waiting behind the start-up screen no longer keeps it there for 90 seconds.
 - Rating card: after a film or a season's last episode, give it your own 1 to 10 stars (Skin settings, Player).
 - Fusion: the screens that still had the old focus bar now have the frosted one, the Up next card included.
-- Readable text on every focus bar, no cut-off lines in the library, and one clock in Aeon Glass.
 		</news>
 		<assets>
 			<icon>resources/icon.png</icon>
