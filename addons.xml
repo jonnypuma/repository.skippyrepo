@@ -682,7 +682,7 @@ v1.0.0
         <reuselanguageinvoker>false</reuselanguageinvoker>
     </extension>
 </addon>
-<addon id="skin.aeon.fuse" version="0.59.5" name="Aeon Fuse" provider-name="Skippy-McSkipface">
+<addon id="skin.aeon.fuse" version="0.59.6" name="Aeon Fuse" provider-name="Skippy-McSkipface">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.skinvariables" version="2.1.21"/>
@@ -719,7 +719,10 @@ v1.0.0
 		<license>GPL-2.0-or-later</license>
 		<source>https://github.com/jonnypuma</source>
 		<website>https://jonnypuma.github.io/</website>
-		<news>v0.59.5
+		<news>v0.59.6
+- Library views: the scroll bar keeps the focus while you page, and OK on it goes back to the list.
+- Fused Glass and Fusion: the scroll bar cursor keeps its shape on short lists.
+v0.59.5
 - Fusion: more room for Up next in the player controls, and long titles keep scrolling.
 v0.59.4
 - Fusion and Aeon Glass: in settings rows with arrows, the arrow in focus is filled with gold.
@@ -736,9 +739,6 @@ v0.59.1
 - Fusion: new player controls along the bottom edge, and a small bar in the same look while you skip or pause.
 - Aeon and Aeon Glass: a new TV guide with days and programme details, a search page that shows results as you type, and chapter, picture and sound in the player.
 - Context menus show when there are more rows.
-v0.59.0
-- Faster start: Home's rows load as soon as Home opens, and a system window waiting behind the start-up screen no longer keeps it there for 90 seconds.
-- Rating card: after a film or a season's last episode, give it your own 1 to 10 stars (Skin settings, Player).
 		</news>
 		<assets>
 			<icon>resources/icon.png</icon>
